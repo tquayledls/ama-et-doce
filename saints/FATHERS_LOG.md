@@ -25,3 +25,4 @@ Every reading used on the Church Fathers tab, one row per day. Before choosing a
 | 19 | 2026-11-26 | 19 | Mary ever-virgin | St. Jerome | *Against Helvidius* 3, 4, 6 (NPNF2 6, trans. Fremantle, Lewis and Martley) | ~1,550 | [fathers](fathers/2026-11-26-mary-ever-virgin.html) |
 | 20 | 2026-11-27 | 20 | The Word made flesh, at Christmas | St. Gregory Nazianzen | *Oration* 38 I–IV, XIII–XIV (NPNF2 7, trans. Browne and Swallow) | ~1,600 | [fathers](fathers/2026-11-27-the-word-made-flesh.html) |
 | 21 | 2026-11-28 | 21 | The Epiphany and the Baptism of the Lord | St. Gregory Nazianzen | *Oration* 39 I–II, XIV–XVI (NPNF2 7, trans. Browne and Swallow) | ~1,610 | [fathers](fathers/2026-11-28-the-baptism-of-the-lord.html) |
+| 22 | 2026-11-29 | 22 | The Cross | St. Cyril of Jerusalem | *Catechetical Lectures* 13 (On the words, Crucified and Buried) secs. 1–4, 18–20, 28, 36 (NPNF2 7, trans. Gifford) | 1,986 | [fathers](fathers/2026-11-29-the-cross.html) |
