@@ -27,3 +27,4 @@ One article a day, in order (see `SUMMA_PLAN.md`). Seq is the article's line num
 | 21 | 2026-11-28 | 21 | I, q.3, a.8 | Whether God enters into the composition of other things? | *The Creation of Adam*, Michelangelo, c. 1512, Sistine Chapel ceiling, Vatican | [summa](summa/2026-11-28-summa-i-q3-a8.html) |
 | 22 | 2026-11-29 | 22 | I, q.4, a.1 | Whether God is perfect? | *Christ Pantocrator*, encaustic icon, 6th century, Saint Catherine's Monastery, Sinai | [summa](summa/2026-11-29-summa-i-q4-a1.html) |
 | 23 | 2026-11-30 | 23 | I, q.4, a.2 | Whether the perfections of all things are in God? | *Theology (Divinarum rerum notitia)*, Raphael, 1509–11, Stanza della Segnatura, Vatican | [summa](summa/2026-11-30-summa-i-q4-a2.html) |
+| 24 | 2026-12-01 | 24 | I, q.4, a.3 | Whether any creature can be like God? | *The Ancient of Days (Europe a Prophecy, frontispiece)*, William Blake, 1794 | [summa](summa/2026-12-01-summa-i-q4-a3.html) |

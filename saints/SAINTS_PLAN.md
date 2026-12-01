@@ -102,7 +102,7 @@ Subject line format: `Saint of the Day — <Month D>: <Saint Name>`
 | Nov 28 | St. Catherine of Siena | Open day ✅ |
 | Nov 29 | St. John the Baptist | First Sunday of Advent | ✅
 | Nov 30 | St. Andrew the Apostle | Feast ✅ |
-| Dec 1 | St. Edmund Campion | Apologist and martyr |
+| Dec 1 | St. Edmund Campion | Apologist and martyr ✅ |
 | Dec 2 | St. Cyril of Jerusalem | Open day (catechetical lectures) |
 | Dec 3 | St. Francis Xavier | Memorial |
 | Dec 4 | St. John Damascene | Optional memorial |
