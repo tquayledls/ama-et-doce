@@ -71,7 +71,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 23. ✅ The Descent into hell: Cyril of Jerusalem, *Catechetical Lecture* 14 (selections)
 24. ✅ The Resurrection of Christ: Athanasius, *On the Incarnation* 26–32
 25. ✅ The Ascension: Leo the Great, *Sermons* 73–74
-26. The Holy Spirit: Basil, *On the Holy Spirit* 9; Cyril of Jerusalem, *Catechetical Lecture* 16
+26. ✅ The Holy Spirit: Basil, *On the Holy Spirit* 9; Cyril of Jerusalem, *Catechetical Lecture* 16 (Cyril used 2026-12-03; Basil still unused)
 27. The Church, the Body of Christ: Augustine, *Homilies on 1 John* (selections)
 28. One Church: Cyprian, *On the Unity of the Church*
 29. Peter and his successors: Leo the Great, *Sermons* 3–4; Cyprian, Letter 54 (ANF numbering)
