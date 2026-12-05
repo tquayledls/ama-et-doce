@@ -73,7 +73,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 25. ✅ The Ascension: Leo the Great, *Sermons* 73–74
 26. ✅ The Holy Spirit: Basil, *On the Holy Spirit* 9; Cyril of Jerusalem, *Catechetical Lecture* 16 (Cyril used 2026-12-03; Basil still unused)
 27. ✅ The Church, the Body of Christ: Augustine, *Homilies on 1 John* (selections)
-28. One Church: Cyprian, *On the Unity of the Church*
+28. ✅ One Church: Cyprian, *On the Unity of the Church*
 29. Peter and his successors: Leo the Great, *Sermons* 3–4; Cyprian, Letter 54 (ANF numbering)
 30. Catholic: what the name means: Cyril of Jerusalem, *Catechetical Lecture* 18.22–28; Augustine, *Against the Epistle of Manichaeus* 4–5
 31. Holding the faith handed down: Vincent of Lérins, *Commonitory* 2–6, 23

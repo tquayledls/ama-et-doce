@@ -31,3 +31,4 @@ Every reading used on the Church Fathers tab, one row per day. Before choosing a
 | 25 | 2026-12-02 | 25 | The Ascension | St. Leo the Great | *Sermons* 73 and 74 (On the Lord's Ascension I–II) chs. 1–4 of each (NPNF2 12, trans. Feltoe) | ~2,100 | [fathers](fathers/2026-12-02-the-ascension.html) |
 | 26 | 2026-12-03 | 26 | The Holy Spirit | St. Cyril of Jerusalem | *Catechetical Lectures* 16 (On the Article, And in One Holy Ghost) secs. 3, 12, 19, 20, 22–24 (NPNF2 7, trans. Gifford) | ~1,910 | [fathers](fathers/2026-12-03-the-holy-spirit.html) |
 | 27 | 2026-12-04 | 27 | The Church, the Body of Christ | St. Augustine | *Homilies on the First Epistle of John*, Homily 1, secs. 2, 12, 13 (NPNF1 7, trans. Browne, rev. Myers) | ~2,165 | [fathers](fathers/2026-12-04-the-church-the-body-of-christ.html) |
+| 28 | 2026-12-05 | 28 | One Church | St. Cyprian | *On the Unity of the Church* chs. 4–9 (ANF 5, trans. Wallis) | ~1,700 | [fathers](fathers/2026-12-05-one-church.html) |

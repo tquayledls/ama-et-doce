@@ -31,3 +31,4 @@ One article a day, in order (see `SUMMA_PLAN.md`). Seq is the article's line num
 | 25 | 2026-12-02 | 25 | I, q.5, a.1 | Whether goodness differs really from being? | *The School of Athens*, Raphael, 1509–11, Stanza della Segnatura, Vatican | [summa](summa/2026-12-02-summa-i-q5-a1.html) |
 | 26 | 2026-12-03 | 26 | I, q.5, a.2 | Whether goodness is prior in idea to being? | *Triumph of St Thomas Aquinas*, Lippo Memmi, c. 1340, Santa Caterina, Pisa | [summa](summa/2026-12-03-summa-i-q5-a2.html) |
 | 27 | 2026-12-04 | 27 | I, q.5, a.3 | Whether every being is good? | *The Creation of Adam*, Michelangelo, c. 1512, Sistine Chapel, Vatican | [summa](summa/2026-12-04-summa-i-q5-a3.html) |
+| 28 | 2026-12-05 | 28 | I, q.5, a.4 | Whether goodness has the aspect of a final cause? | *The Empyrean (Paradiso, Canto 31)*, Gustave Doré, 1868 | [summa](summa/2026-12-05-summa-i-q5-a4.html) |
