@@ -18,7 +18,7 @@ becomes a real footnote at the foot of the printed page. The web "Sources" list 
 """
 import argparse, html, io, os, re, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(__file__))
-from build_page import fetch_image, COLORS
+from build_page import fetch_image, COLORS, NOTE
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -27,6 +27,8 @@ def main():
     for f in ("email", "notes", "out", "commons-file", "name", "titles", "feast", "date", "color", "image-title", "image-artist"):
         a.add_argument("--" + f, required=True)
     a.add_argument("--occasion", default="")
+    a.add_argument("--writings", default="", help="saints/writings/<date>-<slug>.html: printed as its own section")
+    a.add_argument("--writings-notes", default="", help="saints/print/<date>-<slug>.writings-notes.html: its written citations")
     o = a.parse_args()
 
     notes = re.findall(r"<li>(.*?)</li>", open(o.notes, encoding="utf-8").read(), re.S)
@@ -34,6 +36,25 @@ def main():
         sys.exit("Print notes must be written citations only: remove web addresses.")
     src = open(o.email, encoding="utf-8").read()
     src = src[: src.find("<h3>Sources</h3>")] if "<h3>Sources</h3>" in src else src
+    src = NOTE.sub(r"\1", src)  # margin notes are for the screen: keep the anchor words only
+    if o.writings:
+        # The saint's own words go in as one section, before the prayer (or the takeaway). Their footnotes
+        # come from --writings-notes and are numbered after the entry's.
+        w = open(o.writings, encoding="utf-8").read().split("<h3>Sources</h3>")[0]
+        wm = re.match(r"\s*<h2>(.*?)</h2>\s*<p><em>(.*?)</em></p>\s*", w, re.S)
+        if not wm:
+            sys.exit("Writings file must start with <h2>Title</h2> and a <p><em>byline</em></p>.")
+        wnotes = re.findall(r"<li>(.*?)</li>", open(o.writings_notes, encoding="utf-8").read(), re.S) if o.writings_notes else []
+        if any(re.search(r"https?://|www\.|\b\w+\.(org|com|va|net)\b", n) for n in wnotes):
+            sys.exit("Print notes must be written citations only: remove web addresses.")
+        off = len(notes)
+        body = NOTE.sub(r"\1", w[wm.end():])
+        body = re.sub(r"\[(\d+)\]", lambda m: f"[{int(m.group(1)) + off}]", body)
+        body = re.sub(r"<(/?)h3>", r"<\1h4>", body)
+        notes = notes + wnotes
+        section = f"<h3>{wm.group(1)}</h3>\n{body}"
+        at = re.search(r"<h3>\s*(Pray|Devotional|Today)", src)
+        src = src[: at.start()] + section + src[at.start():] if at else src + section
     markers = sorted({int(x) for x in re.findall(r"\[(\d+)\]", src)})
     if markers and markers[-1] > len(notes):
         sys.exit(f"Entry uses note [{markers[-1]}] but the notes file has only {len(notes)} entries.")
@@ -78,7 +99,7 @@ def main():
         cls = "intro"
         if h:
             t = h.group(1).lower()
-            cls = "quote" if "excerpt" in t else "prayer" if "prayer" in t else ""
+            cls = "quote" if "excerpt" in t else "prayer" if ("prayer" in t or t.startswith("pray")) else ""
         part = re.sub(r"<p>([^<]*pray for us\.[^<]*)</p>\s*$", r'<p class="closing">\1</p>', part.strip())
         out.append(f'<section class="{cls}">\n{part}\n</section>')
     body = "\n".join(out)

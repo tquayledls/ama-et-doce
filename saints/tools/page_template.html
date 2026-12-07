@@ -160,6 +160,22 @@ article.fathers .excerpt .mn-block > p { font-size: 1.16rem; line-height: 1.72; 
 article.summa .article-text .mn-block > p { font-size: 1.12rem; line-height: 1.7; }
 article.summa .article-text .mn-block > p.objection { color: var(--muted); }
 
+/* Life-and-writings format: "On this page" strip, life chapters, quotations, At a Glance, saint's writings tab */
+.onpage { font-family: var(--label); font-size: .8rem; letter-spacing: .06em; color: var(--muted); display: flex; flex-wrap: wrap; gap: .3rem .9rem; padding-bottom: .9rem; border-bottom: 1px solid var(--rule); }
+.onpage a { color: var(--lapis); text-decoration: none; }
+.onpage a:hover { text-decoration: underline; }
+.onpage b { color: var(--gilt); font-weight: 600; }
+article section[id] { scroll-margin-top: 1rem; }
+article section h4 { font-family: var(--display); font-weight: 600; font-size: 1.3rem; color: var(--lapis); margin: .9rem 0 -.2rem; }
+ul.glance { list-style: none; display: grid; gap: .35rem; border-left: 2px solid var(--gilt); padding-left: 1rem; }
+#saint blockquote { margin: 0; }
+#saint blockquote p { font-size: 1.14rem; line-height: 1.6; font-style: italic; padding-left: 1.1rem; border-left: 2px solid var(--gilt); margin: 0; }
+#saint .mn-block { display: block !important; }
+#saint .mnotes { margin-top: .5rem; }
+.lead-in { font-style: italic; color: var(--muted); }
+article.fathers .excerpt p.lead-in::first-letter { font: inherit; float: none; color: inherit; padding: 0; }
+article.fathers .excerpt p.verse { font-size: 1.2rem; line-height: 1.75; font-style: italic; padding-left: 1.4rem; }
+
 @media (max-width: 760px) {
   .leaf { grid-template-columns: minmax(0, 1fr); }
   figure { position: static; max-width: 30rem; margin-inline: auto; width: 100%; }
@@ -216,7 +232,8 @@ article.summa .article-text .mn-block > p.objection { color: var(--muted); }
     var wide = window.matchMedia("(min-width: 980px)");
     function place() {
       var on = root.getAttribute("data-mnotes") !== "off" && wide.matches;
-      document.querySelectorAll(".mn-block").forEach(function (blk) {
+      // Notes in the Saint tab stay under their paragraph (its text column is too narrow for a margin).
+      document.querySelectorAll(".tabpanel:not(#saint) .mn-block").forEach(function (blk) {
         var box = blk.querySelector(".mnotes");
         var notes = box.querySelectorAll(".mnote");
         if (!on || !blk.offsetParent) {

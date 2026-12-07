@@ -4,6 +4,7 @@
 Usage:
   python3 saints/tools/build_page.py \
     --fathers saints/fathers/2026-11-05-knowing-god-through-his-works.html \
+    --writings saints/writings/2026-11-01-bernard-of-clairvaux.html --life-tab "His Life" \
     --email saints/entries/2026-11-01-bernard-of-clairvaux.html \
     --out saints/pages/2026-11-01-bernard-of-clairvaux.html \
     --commons-file "San_Bernardo,_de_Juan_Correa_de_Vivar_(Museo_del_Prado).jpg" \
@@ -113,8 +114,10 @@ def notes_before_sources(s: str) -> str:
     head, sep, tail = s.partition("<h3>Sources</h3>")
     return apply_notes(head) + sep + tail
 
-def fathers_panel(src: str):
+def fathers_panel(src: str, pid: str = "fathers", kicker: str = "From the Church Fathers", fn: str = "ffn"):
     """The Church Fathers reading (saints/fathers/<date>-<topic>.html) -> (tab label, tab panel HTML).
+    The saint's own writings (saints/writings/<date>-<slug>.html) use the same layout and this same function,
+    with pid="writings", kicker="In his own words" and fn="wfn".
 
     Source layout: <h2>Topic</h2>, <p><em>Father(s) and work(s)</em></p>, a footnoted headnote,
     then one <h3> per excerpt (with optional <h4> chapter heads), then <h3>Sources</h3><ol>."""
@@ -125,7 +128,7 @@ def fathers_panel(src: str):
     reading = rest.split("<h3>Sources</h3>")[0]
     words = len(html.unescape(re.sub(r"<[^>]+>|\[\d+\]", " ", plain_notes(reading))).split())
     minutes = max(1, round(words / 230))
-    rest = notes_before_sources(link_notes(rest, "ffn", "fref"))
+    rest = notes_before_sources(link_notes(rest, fn, fn.replace("fn", "ref")))
     parts = re.split(r"(?=<h3>)", rest.strip())
     out = []
     for p in parts:
@@ -137,9 +140,9 @@ def fathers_panel(src: str):
             out.append(f'<section class="excerpt">\n{p.strip()}\n</section>')
         else:
             out.append(f'<section class="headnote">\n{p.strip()}\n</section>')
-    panel = ('<div class="tabpanel" id="fathers" role="tabpanel" aria-labelledby="tab-fathers">\n'
+    panel = (f'<div class="tabpanel" id="{pid}" role="tabpanel" aria-labelledby="tab-{pid}">\n'
              '<article class="fathers">\n<header class="reading-head">\n'
-             f'<p class="kicker">From the Church Fathers · about {minutes} min read</p>\n'
+             f'<p class="kicker">{kicker} · about {minutes} min read</p>\n'
              + (MN_TOGGLE + "\n" if "mn-block" in rest else "")
              + f'<h2>{topic}</h2>\n<p class="byline">{byline}</p>\n</header>\n'
              + "\n".join(out) + "\n</article>\n</div>")
@@ -179,11 +182,17 @@ def summa_panel(src: str):
              "</article>\n</div>")
     return label, panel
 
-def body_from_email(src: str) -> str:
+def slug(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", html.unescape(re.sub(r"<[^>]+>", "", text)).lower()).strip("-")
+
+def body_from_email(src: str, nav_extra: str = "") -> str:
+    """The Saint tab. Margin notes ([[anchor::note]]) work here too; on this tab they sit under their paragraph.
+    With nav_extra (the life-and-writings format), each section gets an id and the tab opens with an
+    "On this page" strip that ends with nav_extra (a link to the writings tab)."""
     s = re.sub(r"^\s*<h2>.*?</h2>\s*", "", src, count=1, flags=re.S)
     s = re.sub(r"^\s*<p><em>(?:(?!</p>).)*</em>(?:\s*\[\d+\])*</p>\s*", "", s, count=1, flags=re.S)
     s = re.sub(r"<h3>\s*(Painting|Image|Icon)[^<]*</h3>\s*<p>.*?</p>\s*", "", s, count=1, flags=re.S | re.I)
-    s = link_notes(s)
+    s = notes_before_sources(link_notes(s))
     # wrap each <h3> section in <section>
     parts = re.split(r"(?=<h3>)", s.strip())
     out = []
@@ -191,9 +200,14 @@ def body_from_email(src: str) -> str:
         if not p.strip():
             continue
         if p.startswith("<h3>"):
-            out.append(f"<section>\n{p.strip()}\n</section>")
+            sid = slug(re.match(r"<h3>(.*?)</h3>", p, re.S).group(1))
+            out.append(f'<section id="{sid}">\n{p.strip()}\n</section>' if nav_extra else f"<section>\n{p.strip()}\n</section>")
         else:
             out.append(f"<section class=\"intro\">\n{p.strip()}\n</section>")
+    if nav_extra:
+        links = "".join(f'<a href="#{slug(t)}">{re.sub(r"<[^>]+>", "", t)}</a>'
+                        for t in re.findall(r"<h3>(.*?)</h3>", s, re.S) if slug(t) != "sources")
+        out.insert(0, f'<nav class="onpage" aria-label="On this page"><b>On this page</b>{links}{nav_extra}</nav>')
     return "\n".join(out)
 
 TEMPLATE = open(__file__.replace("build_page.py", "page_template.html"), encoding="utf-8").read()
@@ -203,6 +217,8 @@ def main():
     for f in ("email", "out", "commons-file", "name", "titles", "feast", "date", "color", "image-title", "image-artist"):
         a.add_argument("--" + f, required=True)
     a.add_argument("--occasion", default="")
+    a.add_argument("--writings", default="", help="saints/writings/<date>-<slug>.html: the saint's own words (second tab)")
+    a.add_argument("--life-tab", default="Saint of the Day", help='label of the first tab: "His Life" or "Her Life"')
     a.add_argument("--fathers", default="", help="saints/fathers/<date>-<topic>.html: the Church Fathers tab")
     a.add_argument("--summa", default="", help="saints/summa/<date>-summa-....html: the Summa tab")
     o = a.parse_args()
@@ -212,7 +228,16 @@ def main():
     img = shrink(fetch_image(o.commons_file))
     commons_url = "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(o.commons_file.removeprefix("File:").replace(" ", "_"), safe="(),_.-")
     e = html.escape
-    tabs, panels = [], ""
+    tabs, panels, nav_extra = [], "", ""
+    if o.writings:
+        wsrc = open(o.writings, encoding="utf-8").read()
+        wtitle = re.sub(r"<[^>]+>", "", re.match(r"\s*<h2>(.*?)</h2>", wsrc, re.S).group(1)).strip()
+        low = wtitle.lower()
+        kicker = "In her own words" if "her own" in low else "In his own words" if "his own" in low else wtitle
+        _, writings, wmin = fathers_panel(wsrc, "writings", kicker, "wfn")
+        tabs.append(("writings", f"{e(wtitle)} <span>· {wmin} min</span>"))
+        panels += writings + "\n"
+        nav_extra = f'<a href="#writings">{e(wtitle)} →</a>'
     if o.fathers:
         topic, fathers, minutes = fathers_panel(open(o.fathers, encoding="utf-8").read())
         tabs.append(("fathers", f"Church Fathers <span>· {e(topic)}</span>"))
@@ -224,7 +249,7 @@ def main():
     tabs_html = ""
     if tabs:
         tabs_html = ('<div class="tabs" role="tablist" aria-label="Today\'s readings">'
-                     '<a role="tab" id="tab-saint" href="#saint" aria-controls="saint" aria-selected="true">Saint of the Day</a>'
+                     '<a role="tab" id="tab-saint" href="#saint" aria-controls="saint" aria-selected="true">' + e(o.life_tab) + '</a>'
                      + "".join(f'<a role="tab" id="tab-{k}" href="#{k}" aria-controls="{k}" aria-selected="false">{v}</a>' for k, v in tabs)
                      + "</div>")
     page = TEMPLATE
@@ -237,7 +262,7 @@ def main():
         "{{IMG_TITLE}}": e(o.image_title), "{{IMG_ARTIST}}": e(o.image_artist),
         "{{IMG_URL}}": e(commons_url),
         "{{TABS}}": tabs_html, "{{FATHERS}}": panels,
-        "{{BODY}}": body_from_email(open(o.email, encoding="utf-8").read()),
+        "{{BODY}}": body_from_email(open(o.email, encoding="utf-8").read(), nav_extra),
     }.items():
         page = page.replace(k, v)
     open(o.out, "w", encoding="utf-8").write(page)
