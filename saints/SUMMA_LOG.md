@@ -33,3 +33,4 @@ One article a day, in order (see `SUMMA_PLAN.md`). Seq is the article's line num
 | 27 | 2026-12-04 | 27 | I, q.5, a.3 | Whether every being is good? | *The Creation of Adam*, Michelangelo, c. 1512, Sistine Chapel, Vatican | [summa](summa/2026-12-04-summa-i-q5-a3.html) |
 | 28 | 2026-12-05 | 28 | I, q.5, a.4 | Whether goodness has the aspect of a final cause? | *The Empyrean (Paradiso, Canto 31)*, Gustave Doré, 1868 | [summa](summa/2026-12-05-summa-i-q5-a4.html) |
 | 29 | 2026-12-06 | 29 | I, q.5, a.5 | Whether the essence of goodness consists in mode, species and order? | *Christ Pantocrator*, encaustic icon, 6th century, Saint Catherine's Monastery, Sinai | [summa](summa/2026-12-06-summa-i-q5-a5.html) |
+| 30 | 2026-12-07 | 30 | I, q.5, a.6 | Whether goodness is rightly divided into the virtuous, the useful and the pleasant? | *Aristotle with a Bust of Homer*, Rembrandt, 1653, Metropolitan Museum of Art, New York | [summa](summa/2026-12-07-summa-i-q5-a6.html) |

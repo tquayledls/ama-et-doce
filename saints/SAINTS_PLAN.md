@@ -108,7 +108,7 @@ Subject line format: `Saint of the Day — <Month D>: <Saint Name>`
 | Dec 4 | St. John Damascene | Optional memorial ✅ |
 | Dec 5 | St. Sabbas | Traditional feast ✅ |
 | Dec 6 | St. Nicholas | Optional memorial ✅ |
-| Dec 7 | St. Ambrose | Memorial |
+| Dec 7 | St. Ambrose | Memorial ✅ |
 | Dec 8 | St. Bernadette Soubirous | Immaculate Conception ("I am the Immaculate Conception") |
 | Dec 9 | St. Juan Diego | Optional memorial |
 | Dec 10 | St. Hilary of Poitiers | Open day |
