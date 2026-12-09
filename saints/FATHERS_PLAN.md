@@ -77,7 +77,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 29. ✅ Peter and his successors: Leo the Great, *Sermons* 3–4; Cyprian, Letter 54 (ANF numbering) (Leo Sermon 3 used 2026-12-06; Sermon 4 and Cyprian letter still unused)
 30. ✅ Catholic: what the name means: Cyril of Jerusalem, *Catechetical Lecture* 18.22–28; Augustine, *Against the Epistle of Manichaeus* 4–5
 31. ✅ Holding the faith handed down: Vincent of Lérins, *Commonitory* 2–6, 23
-32. The communion of saints: Cyril of Jerusalem, *Mystagogical Catechesis* 5.8–10; Augustine, *City of God* XXII.8–10
+32. ✅ The communion of saints: Cyril of Jerusalem, *Mystagogical Catechesis* 5.8–10; Augustine, *City of God* XXII.8–10
 33. The forgiveness of sins: Augustine, *Enchiridion* 64–83
 34. The resurrection of the body: Athenagoras, *On the Resurrection of the Dead*; Tertullian, *On the Resurrection of the Flesh*
 35. Death: Cyprian, *On Mortality*
