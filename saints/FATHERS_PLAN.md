@@ -78,7 +78,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 30. ✅ Catholic: what the name means: Cyril of Jerusalem, *Catechetical Lecture* 18.22–28; Augustine, *Against the Epistle of Manichaeus* 4–5
 31. ✅ Holding the faith handed down: Vincent of Lérins, *Commonitory* 2–6, 23
 32. ✅ The communion of saints: Cyril of Jerusalem, *Mystagogical Catechesis* 5.8–10; Augustine, *City of God* XXII.8–10
-33. The forgiveness of sins: Augustine, *Enchiridion* 64–83
+33. ✅ The forgiveness of sins: Augustine, *Enchiridion* 64–83 (chs. 64–66, 71, 73–74, 82–83 used 2026-12-10)
 34. The resurrection of the body: Athenagoras, *On the Resurrection of the Dead*; Tertullian, *On the Resurrection of the Flesh*
 35. Death: Cyprian, *On Mortality*
 36. The Judgment: Cyril of Jerusalem, *Catechetical Lecture* 15
