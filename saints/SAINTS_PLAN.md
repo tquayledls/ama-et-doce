@@ -136,7 +136,7 @@ Subject line format: `Saint of the Day — <Month D>: <Saint Name>`
 | Dec 8 | St. Bernadette Soubirous | Immaculate Conception ("I am the Immaculate Conception") ✅ |
 | Dec 9 | St. Juan Diego | Optional memorial ✅ |
 | Dec 10 | St. Hilary of Poitiers | Open day ✅ |
-| Dec 11 | St. Damasus I | Optional memorial |
+| Dec 11 | St. Damasus I | Optional memorial ✅ |
 | Dec 12 | St. Kateri Tekakwitha | Our Lady of Guadalupe (Patroness of the Americas) |
 | Dec 13 | St. Lucy | Memorial |
 | Dec 14 | St. John of the Cross | Memorial |
