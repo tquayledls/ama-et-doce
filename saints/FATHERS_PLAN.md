@@ -80,7 +80,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 32. ✅ The communion of saints: Cyril of Jerusalem, *Mystagogical Catechesis* 5.8–10; Augustine, *City of God* XXII.8–10
 33. ✅ The forgiveness of sins: Augustine, *Enchiridion* 64–83 (chs. 64–66, 71, 73–74, 82–83 used 2026-12-10)
 34. ✅ The resurrection of the body: Athenagoras, *On the Resurrection of the Dead*; Tertullian, *On the Resurrection of the Flesh* (Athenagoras chs. 3, 16 and Tertullian chs. 8, 9, 12 used 2026-12-11)
-35. Death: Cyprian, *On Mortality*
+35. ✅ Death: Cyprian, *On Mortality* (chs. 3–4, 7, 15, 21–22, 24, 26 used 2026-12-12)
 36. The Judgment: Cyril of Jerusalem, *Catechetical Lecture* 15
 37. Heaven and the vision of God: Augustine, *City of God* XXII.29–30
 38. Hell: Augustine, *City of God* XXI (selections)
