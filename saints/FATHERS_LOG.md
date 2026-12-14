@@ -40,3 +40,4 @@ Every reading used on the Church Fathers tab, one row per day. Before choosing a
 | 34 | 2026-12-11 | 34 | The Resurrection of the Body | Athenagoras; Tertullian | *On the Resurrection of the Dead* chs. 3, 16 (ANF 2, trans. Pratten); *On the Resurrection of the Flesh* chs. 8, 9, 12 (ANF 3, trans. Holmes) | ~2,350 | [fathers](fathers/2026-12-11-the-resurrection-of-the-body.html) |
 | 35 | 2026-12-12 | 35 | Death | St. Cyprian | *On the Mortality* chs. 3–4, 7, 15, 21–22, 24, 26 (ANF 5, trans. Wallis) | ~1,850 | [fathers](fathers/2026-12-12-death.html) |
 | 36 | 2026-12-13 | 36 | The Judgment | St. Cyril of Jerusalem | *Catechetical Lecture* 15 secs. 1, 3, 22–25 (NPNF2 7, trans. Gifford) | ~2,100 | [fathers](fathers/2026-12-13-the-judgment.html) |
+| 37 | 2026-12-14 | 37 | Heaven and the Vision of God | St. Augustine | *The City of God* XXII chs. 29, 30 (excerpts) (NPNF1 2, trans. Dods) | ~2,300 | [fathers](fathers/2026-12-14-heaven-and-the-vision-of-god.html) |

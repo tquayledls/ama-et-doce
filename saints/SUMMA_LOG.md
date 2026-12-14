@@ -40,3 +40,4 @@ One article a day, in order (see `SUMMA_PLAN.md`). Seq is the article's line num
 | 34 | 2026-12-11 | 34 | I, q.6, a.4 | Whether all things are good by the divine goodness? | *The Creation of Adam*, Michelangelo, c. 1511–12, Sistine Chapel, Vatican City | [summa](summa/2026-12-11-summa-i-q6-a4.html) |
 | 35 | 2026-12-12 | 35 | I, q.7, a.1 | Whether God is infinite? | *The Ninth Heaven (Paradiso, Canto 28)*, Gustave Doré, 1868 | [summa](summa/2026-12-12-summa-i-q7-a1.html) |
 | 36 | 2026-12-13 | 36 | I, q.7, a.2 | Whether anything but God can be essentially infinite? | *The Ancient of Days (frontispiece to Europe a Prophecy)*, William Blake, 1794, Library of Congress | [summa](summa/2026-12-13-summa-i-q7-a2.html) |
+| 37 | 2026-12-14 | 37 | I, q.7, a.3 | Whether an actually infinite magnitude can exist? | *The Flammarion engraving (L'atmosphère: météorologie populaire)*, anonymous, in Camille Flammarion, 1888 | [summa](summa/2026-12-14-summa-i-q7-a3.html) |

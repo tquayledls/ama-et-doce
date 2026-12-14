@@ -139,7 +139,7 @@ Subject line format: `Saint of the Day — <Month D>: <Saint Name>`
 | Dec 11 | St. Damasus I | Optional memorial ✅ |
 | Dec 12 | St. Kateri Tekakwitha | Our Lady of Guadalupe (Patroness of the Americas) ✅ |
 | Dec 13 | St. Lucy | Memorial ✅ |
-| Dec 14 | St. John of the Cross | Memorial |
+| Dec 14 | St. John of the Cross | Memorial ✅ |
 | After Dec 14 | Follow the rules above | Extend this table when it runs low |
 
 ## Open-day pool (use when the day has no unused saint)
