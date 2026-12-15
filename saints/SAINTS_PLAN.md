@@ -140,7 +140,8 @@ Subject line format: `Saint of the Day — <Month D>: <Saint Name>`
 | Dec 12 | St. Kateri Tekakwitha | Our Lady of Guadalupe (Patroness of the Americas) ✅ |
 | Dec 13 | St. Lucy | Memorial ✅ |
 | Dec 14 | St. John of the Cross | Memorial ✅ |
-| After Dec 14 | Follow the rules above | Extend this table when it runs low |
+| Dec 15 | St. Ephrem the Syrian | Open day (Advent) ✅ |
+| After Dec 15 | Follow the rules above | Extend this table when it runs low |
 
 ## Open-day pool (use when the day has no unused saint)
 Ignatius of Antioch, Polycarp, Clement of Rome, Cyprian, Hilary of Poitiers, Basil the Great, Gregory Nazianzen, Gregory of Nyssa*, John Chrysostom, Jerome, Ephrem, Benedict, Scholastica, Gregory the Great, Bede, Anselm, Dominic, Francis of Assisi, Clare, Anthony of Padua, Bonaventure, Teresa of Ávila, Ignatius of Loyola, Francis de Sales, Philip Neri, Vincent de Paul, Alphonsus Liguori, Louis de Montfort, Thérèse of Lisieux, Bernadette, Faustina, Maximilian Kolbe, Teresa Benedicta of the Cross (Edith Stein), Pio of Pietrelcina, Josemaría Escrivá, John Paul II, Gianna Beretta Molla, Pier Giorgio Frassati, Carlo Acutis, Louis & Zélie Martin, Elizabeth Ann Seton, John Neumann, Katharine Drexel, Damien of Molokai, Junípero Serra, Isaac Jogues, Paul Miki, Charles Lwanga, Josephine Bakhita, Rose of Lima, Kateri Tekakwitha, Thomas Becket, John Fisher, Joan of Arc, Monica, Patrick, Boniface, Cyril & Methodius.

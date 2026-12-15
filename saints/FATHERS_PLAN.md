@@ -83,7 +83,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 35. ✅ Death: Cyprian, *On Mortality* (chs. 3–4, 7, 15, 21–22, 24, 26 used 2026-12-12)
 36. ✅ The Judgment: Cyril of Jerusalem, *Catechetical Lecture* 15 (secs. 1, 3, 22–25 used 2026-12-13)
 37. ✅ Heaven and the vision of God: Augustine, *City of God* XXII.29–30 (used 2026-12-14)
-38. Hell: Augustine, *City of God* XXI (selections)
+38. ✅ Hell: Augustine, *City of God* XXI (selections) (chs. 1, 9, 11, 12 used 2026-12-15)
 39. Prayer for the dead: Augustine, *Confessions* IX.10–13; *On the Care to Be Had for the Dead*
 
 ### II. The Celebration of the Christian Mystery

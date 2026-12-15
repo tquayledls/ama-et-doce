@@ -41,3 +41,4 @@ One article a day, in order (see `SUMMA_PLAN.md`). Seq is the article's line num
 | 35 | 2026-12-12 | 35 | I, q.7, a.1 | Whether God is infinite? | *The Ninth Heaven (Paradiso, Canto 28)*, Gustave Doré, 1868 | [summa](summa/2026-12-12-summa-i-q7-a1.html) |
 | 36 | 2026-12-13 | 36 | I, q.7, a.2 | Whether anything but God can be essentially infinite? | *The Ancient of Days (frontispiece to Europe a Prophecy)*, William Blake, 1794, Library of Congress | [summa](summa/2026-12-13-summa-i-q7-a2.html) |
 | 37 | 2026-12-14 | 37 | I, q.7, a.3 | Whether an actually infinite magnitude can exist? | *The Flammarion engraving (L'atmosphère: météorologie populaire)*, anonymous, in Camille Flammarion, 1888 | [summa](summa/2026-12-14-summa-i-q7-a3.html) |
+| 38 | 2026-12-15 | 38 | I, q.7, a.4 | Whether an infinite multitude can exist? | *The School of Athens*, Raphael, 1509–11, Stanza della Segnatura, Vatican | [summa](summa/2026-12-15-summa-i-q7-a4.html) |
