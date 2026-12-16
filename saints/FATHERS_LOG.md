@@ -42,3 +42,4 @@ Every reading used on the Church Fathers tab, one row per day. Before choosing a
 | 36 | 2026-12-13 | 36 | The Judgment | St. Cyril of Jerusalem | *Catechetical Lecture* 15 secs. 1, 3, 22–25 (NPNF2 7, trans. Gifford) | ~2,100 | [fathers](fathers/2026-12-13-the-judgment.html) |
 | 37 | 2026-12-14 | 37 | Heaven and the Vision of God | St. Augustine | *The City of God* XXII chs. 29, 30 (excerpts) (NPNF1 2, trans. Dods) | ~2,300 | [fathers](fathers/2026-12-14-heaven-and-the-vision-of-god.html) |
 | 38 | 2026-12-15 | 38 | Hell | St. Augustine | *The City of God* XXI chs. 1, 9, 11, 12 (NPNF1 2, trans. Dods) | ~2,150 | [fathers](fathers/2026-12-15-hell.html) |
+| 39 | 2026-12-16 | 39 | Prayer for the Dead | St. Augustine | *Confessions* IX chs. 11, 13 (NPNF1 1, trans. Pilkington); *On the Care to Be Had for the Dead* chs. 3, 7 (NPNF1 3, trans. Browne) | ~1,830 | [fathers](fathers/2026-12-16-prayer-for-the-dead.html) |

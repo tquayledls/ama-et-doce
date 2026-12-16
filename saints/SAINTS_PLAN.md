@@ -141,6 +141,7 @@ Subject line format: `Saint of the Day — <Month D>: <Saint Name>`
 | Dec 13 | St. Lucy | Memorial ✅ |
 | Dec 14 | St. John of the Cross | Memorial ✅ |
 | Dec 15 | St. Ephrem the Syrian | Open day (Advent) ✅ |
+| Dec 16 | St. Jerome | Open day (Advent; O Sapientia) ✅ |
 | After Dec 15 | Follow the rules above | Extend this table when it runs low |
 
 ## Open-day pool (use when the day has no unused saint)

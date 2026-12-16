@@ -84,7 +84,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 36. ✅ The Judgment: Cyril of Jerusalem, *Catechetical Lecture* 15 (secs. 1, 3, 22–25 used 2026-12-13)
 37. ✅ Heaven and the vision of God: Augustine, *City of God* XXII.29–30 (used 2026-12-14)
 38. ✅ Hell: Augustine, *City of God* XXI (selections) (chs. 1, 9, 11, 12 used 2026-12-15)
-39. Prayer for the dead: Augustine, *Confessions* IX.10–13; *On the Care to Be Had for the Dead*
+39. ✅ Prayer for the dead: Augustine, *Confessions* IX.10–13; *On the Care to Be Had for the Dead* (Conf. IX chs. 11, 13 and Care chs. 3, 7 used 2026-12-16)
 
 ### II. The Celebration of the Christian Mystery
 40. Christian worship in the second century: Justin Martyr, *First Apology* 61–67; *Didache* 7–14
