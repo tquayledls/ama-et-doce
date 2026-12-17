@@ -87,7 +87,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 39. ✅ Prayer for the dead: Augustine, *Confessions* IX.10–13; *On the Care to Be Had for the Dead* (Conf. IX chs. 11, 13 and Care chs. 3, 7 used 2026-12-16)
 
 ### II. The Celebration of the Christian Mystery
-40. Christian worship in the second century: Justin Martyr, *First Apology* 61–67; *Didache* 7–14
+40. ✅ Christian worship in the second century: Justin Martyr, *First Apology* 61–67; *Didache* 7–14 (Justin chs. 61, 65–67 used 2026-12-17; *Didache* still unused)
 41. Baptism: Cyril of Jerusalem, *Mystagogical Catecheses* 1–2; Tertullian, *On Baptism*
 42. Confirmation, the seal of the Spirit: Cyril of Jerusalem, *Mystagogical Catechesis* 3; Ambrose, *On the Mysteries* 7
 43. The Eucharist: the Body and Blood of Christ: Cyril of Jerusalem, *Mystagogical Catechesis* 4; Ambrose, *On the Mysteries* 8–9
