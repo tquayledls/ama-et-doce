@@ -44,3 +44,4 @@ One article a day, in order (see `SUMMA_PLAN.md`). Seq is the article's line num
 | 38 | 2026-12-15 | 38 | I, q.7, a.4 | Whether an infinite multitude can exist? | *The School of Athens*, Raphael, 1509–11, Stanza della Segnatura, Vatican | [summa](summa/2026-12-15-summa-i-q7-a4.html) |
 | 39 | 2026-12-16 | 39 | I, q.8, a.1 | Whether God is in all things? | *The Creation of Adam*, Michelangelo, c. 1511–12, Sistine Chapel, Vatican City | [summa](summa/2026-12-16-summa-i-q8-a1.html) |
 | 40 | 2026-12-17 | 40 | I, q.8, a.2 | Whether God is everywhere? | *The Starry Night*, Vincent van Gogh, 1889, Museum of Modern Art, New York | [summa](summa/2026-12-17-summa-i-q8-a2.html) |
+| 41 | 2026-12-18 | 41 | I, q.8, a.3 | Whether God is everywhere by essence, presence and power? | *Moses and the Burning Bush (Histoire de Moïse: Le buisson ardent)*, tapestry after Charles Le Brun, Gobelins Manufactory, 1685–87, Château de Pau | [summa](summa/2026-12-18-summa-i-q8-a3.html) |
