@@ -89,7 +89,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 ### II. The Celebration of the Christian Mystery
 40. ✅ Christian worship in the second century: Justin Martyr, *First Apology* 61–67; *Didache* 7–14 (Justin chs. 61, 65–67 used 2026-12-17; *Didache* still unused)
 41. ✅ Baptism: Cyril of Jerusalem, *Mystagogical Catecheses* 1–2; Tertullian, *On Baptism* (Tertullian chs. 2, 4, 7 and Cyril MC 2 secs. 2–5, 7 used 2026-12-18; MC 1 still unused)
-42. Confirmation, the seal of the Spirit: Cyril of Jerusalem, *Mystagogical Catechesis* 3; Ambrose, *On the Mysteries* 7
+42. ✅ Confirmation, the seal of the Spirit: Cyril of Jerusalem, *Mystagogical Catechesis* 3; Ambrose, *On the Mysteries* 7 (Cyril MC 3 secs. 1–7 and Ambrose ch. 7 §§ 41–42 used 2026-12-19)
 43. The Eucharist: the Body and Blood of Christ: Cyril of Jerusalem, *Mystagogical Catechesis* 4; Ambrose, *On the Mysteries* 8–9
 44. The Eucharist as sacrifice: Cyril of Jerusalem, *Mystagogical Catechesis* 5; Chrysostom, *Homilies on Hebrews* 17; Augustine, *City of God* X.5–6, 20
 45. Worthy reception of Communion: Chrysostom, *Homilies on 1 Corinthians* 27–28
