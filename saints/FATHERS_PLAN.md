@@ -91,7 +91,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 41. ✅ Baptism: Cyril of Jerusalem, *Mystagogical Catecheses* 1–2; Tertullian, *On Baptism* (Tertullian chs. 2, 4, 7 and Cyril MC 2 secs. 2–5, 7 used 2026-12-18; MC 1 still unused)
 42. ✅ Confirmation, the seal of the Spirit: Cyril of Jerusalem, *Mystagogical Catechesis* 3; Ambrose, *On the Mysteries* 7 (Cyril MC 3 secs. 1–7 and Ambrose ch. 7 §§ 41–42 used 2026-12-19)
 43. ✅ The Eucharist: the Body and Blood of Christ: Cyril of Jerusalem, *Mystagogical Catechesis* 4; Ambrose, *On the Mysteries* 8–9 (Cyril MC 4 secs. 1–9 and Ambrose ch. 9 §§ 50, 52–54 used 2026-12-20; Ambrose ch. 8 still unused)
-44. The Eucharist as sacrifice: Cyril of Jerusalem, *Mystagogical Catechesis* 5; Chrysostom, *Homilies on Hebrews* 17; Augustine, *City of God* X.5–6, 20
+44. ✅ The Eucharist as sacrifice: Cyril of Jerusalem, *Mystagogical Catechesis* 5; Chrysostom, *Homilies on Hebrews* 17; Augustine, *City of God* X.5–6, 20 (Cyril MC 5 secs. 4–7, Chrysostom Heb. Hom. 17 secs. 3, 6 and Augustine City of God X chs. 6, 20 used 2026-12-21; Cyril MC 5 secs. 1–3 and 11–23, Chrysostom's other sections and Augustine X chs. 5, 7 onward still unused)
 45. Worthy reception of Communion: Chrysostom, *Homilies on 1 Corinthians* 27–28
 46. Penance and confession: Ambrose, *On Repentance*; Cyprian, *On the Lapsed* 28–36
 47. Anointing and the care of the sick: Chrysostom, *On the Priesthood* III; Polycarp, *Letter to the Philippians* 6
