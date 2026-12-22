@@ -147,7 +147,8 @@ Subject line format: `Saint of the Day — <Month D>: <Saint Name>`
 | Dec 19 | St. John Chrysostom | Open day (Advent weekday; feast Sep 13) ✅ |
 | Dec 20 | St. Patrick | Open day (Advent Sunday; feast Mar 17). The Confession ✅ |
 | Dec 21 | St. Peter Canisius | Optional memorial (Monday of the Fourth Week of Advent); Jesuit catechist and Doctor of the Church ✅ |
-| After Dec 21 | Follow the rules above | Extend this table when it runs low |
+| Dec 22 | St. Thérèse of Lisieux | Open day (Advent weekday; feast Oct 1). Story of a Soul ✅ |
+| After Dec 22 | Follow the rules above | Extend this table when it runs low |
 
 ## Open-day pool (use when the day has no unused saint)
 Ignatius of Antioch, Polycarp, Clement of Rome, Cyprian, Hilary of Poitiers, Basil the Great, Gregory Nazianzen, Gregory of Nyssa*, John Chrysostom, Jerome, Ephrem, Benedict, Scholastica, Gregory the Great, Bede, Anselm, Dominic, Francis of Assisi, Clare, Anthony of Padua, Bonaventure, Teresa of Ávila, Ignatius of Loyola, Francis de Sales, Philip Neri, Vincent de Paul, Alphonsus Liguori, Louis de Montfort, Thérèse of Lisieux, Bernadette, Faustina, Maximilian Kolbe, Teresa Benedicta of the Cross (Edith Stein), Pio of Pietrelcina, Josemaría Escrivá, John Paul II, Gianna Beretta Molla, Pier Giorgio Frassati, Carlo Acutis, Louis & Zélie Martin, Elizabeth Ann Seton, John Neumann, Katharine Drexel, Damien of Molokai, Junípero Serra, Isaac Jogues, Paul Miki, Charles Lwanga, Josephine Bakhita, Rose of Lima, Kateri Tekakwitha, Thomas Becket, John Fisher, Joan of Arc, Monica, Patrick, Boniface, Cyril & Methodius.
