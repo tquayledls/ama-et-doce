@@ -94,7 +94,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 44. ✅ The Eucharist as sacrifice: Cyril of Jerusalem, *Mystagogical Catechesis* 5; Chrysostom, *Homilies on Hebrews* 17; Augustine, *City of God* X.5–6, 20 (Cyril MC 5 secs. 4–7, Chrysostom Heb. Hom. 17 secs. 3, 6 and Augustine City of God X chs. 6, 20 used 2026-12-21; Cyril MC 5 secs. 1–3 and 11–23, Chrysostom's other sections and Augustine X chs. 5, 7 onward still unused)
 45. ✅ Worthy reception of Communion: Chrysostom, *Homilies on 1 Corinthians* 27–28 (Hom. 27 secs. 6–7 and Hom. 28 secs. 1–2 used 2026-12-22)
 46. ✅ Penance and confession: Ambrose, *On Repentance*; Cyprian, *On the Lapsed* 28–36 (Cyprian chs. 28–30, 35–36 used 2026-12-23; Ambrose and Cyprian chs. 31–34 still unused)
-47. Anointing and the care of the sick: Chrysostom, *On the Priesthood* III; Polycarp, *Letter to the Philippians* 6
+47. ✅ Anointing and the care of the sick: Chrysostom, *On the Priesthood* III; Polycarp, *Letter to the Philippians* 6 (Chrysostom III chs. 5–6, 16 and Polycarp ch. 6 used 2026-12-24)
 48. The priesthood: Chrysostom, *On the Priesthood* III–IV; Gregory Nazianzen, *Oration* 2
 49. Marriage: Tertullian, *To His Wife* II.8; Chrysostom, *Homily* 20 on Ephesians
 50. Virginity for the Kingdom: Ambrose, *On Virgins* I–II; Athanasius, *Life of Antony* 1–14
