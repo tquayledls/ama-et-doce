@@ -95,7 +95,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 45. ✅ Worthy reception of Communion: Chrysostom, *Homilies on 1 Corinthians* 27–28 (Hom. 27 secs. 6–7 and Hom. 28 secs. 1–2 used 2026-12-22)
 46. ✅ Penance and confession: Ambrose, *On Repentance*; Cyprian, *On the Lapsed* 28–36 (Cyprian chs. 28–30, 35–36 used 2026-12-23; Ambrose and Cyprian chs. 31–34 still unused)
 47. ✅ Anointing and the care of the sick: Chrysostom, *On the Priesthood* III; Polycarp, *Letter to the Philippians* 6 (Chrysostom III chs. 5–6, 16 and Polycarp ch. 6 used 2026-12-24)
-48. The priesthood: Chrysostom, *On the Priesthood* III–IV; Gregory Nazianzen, *Oration* 2
+48. ✅ The priesthood: Chrysostom, *On the Priesthood* III–IV; Gregory Nazianzen, *Oration* 2 (Gregory Or. 2 secs. 16, 21, 26, 28, 30, 31 and Chrysostom III ch. 4 used 2026-12-25)
 49. Marriage: Tertullian, *To His Wife* II.8; Chrysostom, *Homily* 20 on Ephesians
 50. Virginity for the Kingdom: Ambrose, *On Virgins* I–II; Athanasius, *Life of Antony* 1–14
 51. The Lord's Day: Ignatius, *Magnesians* 9; Justin, *First Apology* 67; *Didache* 14

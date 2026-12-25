@@ -150,7 +150,8 @@ Subject line format: `Saint of the Day — <Month D>: <Saint Name>`
 | Dec 22 | St. Thérèse of Lisieux | Open day (Advent weekday; feast Oct 1). Story of a Soul ✅ |
 | Dec 23 | St. John of Kanty | Optional memorial; Kraków professor and patron of Poland ✅ |
 | Dec 24 | St. Francis of Assisi | Open day (Christmas Eve); the crib at Greccio ✅ |
-| After Dec 24 | Follow the rules above | Extend this table when it runs low |
+| Dec 25 | St. Gregory Nazianzen | Christmas Day; preacher of Oration 38 on the Birthday of Christ; Doctor of the Church ✅ |
+| After Dec 25 | Follow the rules above | Extend this table when it runs low |
 
 ## Open-day pool (use when the day has no unused saint)
 Ignatius of Antioch, Polycarp, Clement of Rome, Cyprian, Hilary of Poitiers, Basil the Great, Gregory Nazianzen, Gregory of Nyssa*, John Chrysostom, Jerome, Ephrem, Benedict, Scholastica, Gregory the Great, Bede, Anselm, Dominic, Francis of Assisi, Clare, Anthony of Padua, Bonaventure, Teresa of Ávila, Ignatius of Loyola, Francis de Sales, Philip Neri, Vincent de Paul, Alphonsus Liguori, Louis de Montfort, Thérèse of Lisieux, Bernadette, Faustina, Maximilian Kolbe, Teresa Benedicta of the Cross (Edith Stein), Pio of Pietrelcina, Josemaría Escrivá, John Paul II, Gianna Beretta Molla, Pier Giorgio Frassati, Carlo Acutis, Louis & Zélie Martin, Elizabeth Ann Seton, John Neumann, Katharine Drexel, Damien of Molokai, Junípero Serra, Isaac Jogues, Paul Miki, Charles Lwanga, Josephine Bakhita, Rose of Lima, Kateri Tekakwitha, Thomas Becket, John Fisher, Joan of Arc, Monica, Patrick, Boniface, Cyril & Methodius.
