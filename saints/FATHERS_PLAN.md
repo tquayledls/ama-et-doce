@@ -97,7 +97,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 47. ✅ Anointing and the care of the sick: Chrysostom, *On the Priesthood* III; Polycarp, *Letter to the Philippians* 6 (Chrysostom III chs. 5–6, 16 and Polycarp ch. 6 used 2026-12-24)
 48. ✅ The priesthood: Chrysostom, *On the Priesthood* III–IV; Gregory Nazianzen, *Oration* 2 (Gregory Or. 2 secs. 16, 21, 26, 28, 30, 31 and Chrysostom III ch. 4 used 2026-12-25)
 49. ✅ Marriage: Tertullian, *To His Wife* II.8; Chrysostom, *Homily* 20 on Ephesians (Tertullian II.8 and Chrysostom Hom. 20 on Eph. 5:22–33, selections, used 2026-12-26)
-50. Virginity for the Kingdom: Ambrose, *On Virgins* I–II; Athanasius, *Life of Antony* 1–14
+50. ✅ Virginity for the Kingdom: Ambrose, *On Virgins* I–II; Athanasius, *Life of Antony* 1–14 (Ambrose I.2 secs. 5, 7–9, I.3 secs. 10–11 and Antony chs. 2–3 used 2026-12-27)
 51. The Lord's Day: Ignatius, *Magnesians* 9; Justin, *First Apology* 67; *Didache* 14
 52. Feasts and fasts of the Church year: Leo the Great, *Sermons* on Lent (39–50)
 
