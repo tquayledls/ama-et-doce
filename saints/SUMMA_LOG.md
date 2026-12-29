@@ -55,3 +55,4 @@ One article a day, in order (see `SUMMA_PLAN.md`). Seq is the article's line num
 | 49 | 2026-12-26 | 49 | I, q.10, a.5 | The difference of aeviternity and time | Christ Pantocrator, encaustic icon, 6th century, Saint Catherine's Monastery, Sinai | [summa](summa/2026-12-26-summa-i-q10-a5.html) |
 | 50 | 2026-12-27 | 50 | I, q.10, a.6 | Whether there is only one aeviternity? | Christ Pantocrator, encaustic icon, 6th century, Saint Catherine's Monastery, Sinai | [summa](summa/2026-12-27-summa-i-q10-a6.html) |
 | 51 | 2026-12-28 | 51 | I, q.11, a.1 | Whether "one" adds anything to "being"? | Christ Pantocrator, encaustic icon, 6th century, Saint Catherine's Monastery, Sinai | [summa](summa/2026-12-28-summa-i-q11-a1.html) |
+| 52 | 2026-12-29 | 52 | I, q.11, a.2 | Whether "one" and "many" are opposed to each other? | Christ Pantocrator, encaustic icon, 6th century, Saint Catherine's Monastery, Sinai | [summa](summa/2026-12-29-summa-i-q11-a2.html) |

@@ -99,7 +99,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 49. ✅ Marriage: Tertullian, *To His Wife* II.8; Chrysostom, *Homily* 20 on Ephesians (Tertullian II.8 and Chrysostom Hom. 20 on Eph. 5:22–33, selections, used 2026-12-26)
 50. ✅ Virginity for the Kingdom: Ambrose, *On Virgins* I–II; Athanasius, *Life of Antony* 1–14 (Ambrose I.2 secs. 5, 7–9, I.3 secs. 10–11 and Antony chs. 2–3 used 2026-12-27)
 51. ✅ The Lord's Day: Ignatius, *Magnesians* 9; Justin, *First Apology* 67; *Didache* 14 (*Didache* ch. 14, Ignatius chs. 8–10, *Barnabas* ch. 15 and Justin *Dialogue* chs. 24, 41 used 2026-12-28)
-52. Feasts and fasts of the Church year: Leo the Great, *Sermons* on Lent (39–50)
+52. ✅ Feasts and fasts of the Church year: Leo the Great, *Sermons* on Lent (39–50) (Sermon 39 used whole, 2026-12-29; Sermons 40–50 still unused)
 
 ### III. Life in Christ
 53. Our destiny: happiness in God: Augustine, *City of God* XIX.4–20; *Confessions* X.20–23
