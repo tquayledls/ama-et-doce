@@ -155,7 +155,8 @@ Subject line format: `Saint of the Day — <Month D>: <Saint Name>`
 | Dec 27 | St. John the Apostle and Evangelist | Feast; the disciple whom Jesus loved, author of the Fourth Gospel ✅ |
 | Dec 28 | The Holy Innocents | Feast; the children of Bethlehem killed by Herod ✅ |
 | Dec 29 | St. Thomas Becket | Feast; Archbishop of Canterbury and martyr, killed in his cathedral ✅ |
-| After Dec 29 | Follow the rules above | Extend this table when it runs low |
+| Dec 30 | St. Gregory the Great | Open day (Sixth Day in the Octave of Christmas); Pope and Doctor, the Pastoral Rule ✅ |
+| After Dec 30 | Follow the rules above | Extend this table when it runs low |
 
 ## Open-day pool (use when the day has no unused saint)
 Ignatius of Antioch, Polycarp, Clement of Rome, Cyprian, Hilary of Poitiers, Basil the Great, Gregory Nazianzen, Gregory of Nyssa*, John Chrysostom, Jerome, Ephrem, Benedict, Scholastica, Gregory the Great, Bede, Anselm, Dominic, Francis of Assisi, Clare, Anthony of Padua, Bonaventure, Teresa of Ávila, Ignatius of Loyola, Francis de Sales, Philip Neri, Vincent de Paul, Alphonsus Liguori, Louis de Montfort, Thérèse of Lisieux, Bernadette, Faustina, Maximilian Kolbe, Teresa Benedicta of the Cross (Edith Stein), Pio of Pietrelcina, Josemaría Escrivá, John Paul II, Gianna Beretta Molla, Pier Giorgio Frassati, Carlo Acutis, Louis & Zélie Martin, Elizabeth Ann Seton, John Neumann, Katharine Drexel, Damien of Molokai, Junípero Serra, Isaac Jogues, Paul Miki, Charles Lwanga, Josephine Bakhita, Rose of Lima, Kateri Tekakwitha, Thomas Becket, John Fisher, Joan of Arc, Monica, Patrick, Boniface, Cyril & Methodius.
