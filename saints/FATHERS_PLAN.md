@@ -103,7 +103,7 @@ It follows the order of the Catechism: the Creed, the sacraments, life in Christ
 
 ### III. Life in Christ
 53. ✅ Our destiny: happiness in God: Augustine, *City of God* XIX.4–20; *Confessions* X.20–23 (*Confessions* X chs. 20, 22, 23 and *City of God* XIX chs. 4 first para., 10, 11, 20 used 2026-12-30; XIX chs. 5–9, 12–19 and Conf. X ch. 21 still unused)
-54. Grace and free will: Augustine, *On Grace and Free Will*
+54. ✅ Grace and free will: Augustine, *On Grace and Free Will* (chs. 1, 2, 31, 32 used 2026-12-31)
 55. Conscience and the natural law: Augustine, *Confessions* II.4–10; Tertullian, *The Soul's Testimony*
 56. Love of God and neighbor: Augustine, *Homilies on 1 John* 7–8
 57. Humility: Augustine, *Sermons on the New Testament* (selections); Cassian, *Institutes* XII
