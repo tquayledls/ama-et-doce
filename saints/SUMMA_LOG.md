@@ -58,3 +58,4 @@ One article a day, in order (see `SUMMA_PLAN.md`). Seq is the article's line num
 | 52 | 2026-12-29 | 52 | I, q.11, a.2 | Whether "one" and "many" are opposed to each other? | Christ Pantocrator, encaustic icon, 6th century, Saint Catherine's Monastery, Sinai | [summa](summa/2026-12-29-summa-i-q11-a2.html) |
 | 53 | 2026-12-30 | 53 | I, q.11, a.3 | Whether God is one? | Christ Pantocrator, encaustic icon, 6th century, Saint Catherine's Monastery, Sinai | [summa](summa/2026-12-30-summa-i-q11-a3.html) |
 | 54 | 2026-12-31 | 54 | I, q.11, a.4 | Whether God is supremely one? | Christ Pantocrator, encaustic icon, 6th century, Saint Catherine's Monastery, Sinai | [summa](summa/2026-12-31-summa-i-q11-a4.html) |
+| 55 | 2027-01-01 | 55 | I, q.12, a.1 | Whether any created intellect can see the essence of God? | *The Empyrean (Paradiso, Canto 31)*, Gustave Doré, 1868 | [summa](summa/2027-01-01-summa-i-q12-a1.html) |
